@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.25s ease both; }
+
+/* Formula display */
+.formula {
+  font-family: 'Lora', Georgia, serif;
+  font-style: italic;
+}
+.formula-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-style: normal;
+}
